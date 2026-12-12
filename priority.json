@@ -1,5 +1,5 @@
 {
- "note": "daily-20261105 focus pages (crawl priority); generated from focus-report.json",
+ "note": "daily-20261105 focus pages (crawl priority); generated from focus-report.json ; daily-20261212: kept 12-11 155 entries (auto-recalc would drop 5 slides.com Remove decks whose hrefs point to non-focus pages) + 2 new focus-target satellite pages",
  "urls": [
   "https://dev.to/dylan_yu_7ffff00b5355942d/why-instagram-adds-an-ai-info-label-to-your-photo-and-how-to-check-the-file-first-45ch",
   "https://remove-ai-metadata.lovable.app/",
@@ -155,6 +155,8 @@
   "https://www.joinly.xyz/startups/chatgpt2word-com",
   "https://www.saashub.com/chatgpt2word",
   "https://www.tinylaunch.com/launch/26111-chatgpt2word",
-  "https://www.tipseason.com/aitool/chatgpt2word"
+  "https://www.tipseason.com/aitool/chatgpt2word",
+  "https://kibovrwa.github.io/photo-metadata-removal-by-platform/c2pa-manifest-removal-notes/",
+  "https://ai-photo-metadata-remover-guide.pages.dev/"
  ]
 }
