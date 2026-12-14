@@ -1,6 +1,12 @@
 {
  "note": "daily-20261105 focus pages (crawl priority); generated from focus-report.json ; daily-20261212: kept 12-11 155 entries (auto-recalc would drop 5 slides.com Remove decks whose hrefs point to non-focus pages) + 2 new focus-target satellite pages",
  "urls": [
+  "https://markdrop.in/bazi-glossary-twenty-terms",
+  "https://tot.page/LBb9BLcymKqHkDD0frV1Ag",
+  "https://text.is/bazi-li-chun-and-23-00-day-change",
+  "https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14",
+  "https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0",
+  "https://kibovrwa.github.io/bazi-true-solar-time/",
   "https://dev.to/dylan_yu_7ffff00b5355942d/why-instagram-adds-an-ai-info-label-to-your-photo-and-how-to-check-the-file-first-45ch",
   "https://remove-ai-metadata.lovable.app/",
   "https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary)",
